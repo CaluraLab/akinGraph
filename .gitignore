@@ -1,0 +1,42 @@
+# R session files
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# Package build / check output
+*.tar.gz
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+inst/doc
+doc/
+Meta/
+
+# Rendered vignettes / docs
+vignettes/*.html
+vignettes/*.pdf
+docs/
+
+# Data and results (never commit large objects; example data goes in inst/extdata when small)
+*.rds
+*.RDS
+*.rda
+*.RData
+*.h5
+*.h5ad
+*.loom
+*.xlsx
+*.png
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+.Rproj.user
